@@ -7,7 +7,9 @@ Writes, into the output folder:
   SHA256SUMS.txt
   RELEASE_NOTES.md         the CHANGELOG section for VERSION
 
-Archives are reproducible: files are sorted, timestamps fixed, caches skipped.
+Files are sorted, timestamps fixed and caches skipped, so the same content gives
+the same archive on the same platform; checksums can differ between operating
+systems because their compression libraries differ. Contents stay identical.
 """
 from __future__ import annotations
 
