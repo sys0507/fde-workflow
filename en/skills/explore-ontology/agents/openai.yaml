@@ -1,0 +1,7 @@
+interface:
+  display_name: "Explore Ontology"
+  short_description: "Browse concepts and evidence from analysis questions and view runs, evolution results and version differences"
+  icon_small: "./assets/evoontology.png"
+  icon_large: "./assets/evoontology.png"
+  brand_color: "#3941EA"
+  default_prompt: "Use $explore-ontology to explore this ontology through its questions, evidence, execution results and version comparisons."

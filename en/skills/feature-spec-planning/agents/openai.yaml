@@ -1,0 +1,6 @@
+interface:
+  display_name: "Feature Spec Planning"
+  short_description: "Split a confirmed PRD and Product Spec into Feature-level specs and tasks"
+  default_prompt: "Use $feature-spec-planning to split the confirmed PRD and Product Spec into a Feature Map and three documents per Feature."
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Read Session Context"
+  short_description: "Look up conversation, decisions and execution records of other Codex or Claude Code sessions and continue the current task with sources"
+  default_prompt: "Use $read-session-context to read the given Codex or Claude Code session, work out the user's messages, changes of decisions, actual execution and open work, and keep the original sources."

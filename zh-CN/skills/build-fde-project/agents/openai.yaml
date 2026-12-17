@@ -1,0 +1,4 @@
+interface:
+  display_name: "FDE 项目构建与交付"
+  short_description: "面向 FDE 项目交付，初始化标准工作区与产品工程，并完成已授权的产品开发"
+  default_prompt: "使用 $build-fde-project 先准备外层 Raw 客户原始资料目录与工作区入口，再创建同级的产品工程，初始化标准目录与 AGENTS.md / CLAUDE.md，落盘 PRD、Product Spec 与 Feature 三件套，再实现已授权范围。"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Agent Technology Selection"
+  short_description: "Choose an Agent framework or runtime by business state, tool permissions and integration, verify recovery and connect to implementation"
+  default_prompt: "Use $select-agent-architecture to compare suitable Agent orchestration or runtimes for the current business process, tools, state and data domain, and complete verification, implementation or a Feature plan as authorized."

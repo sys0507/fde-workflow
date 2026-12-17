@@ -1,0 +1,4 @@
+interface:
+  display_name: "FDE Workflow Entry"
+  short_description: "Judge the project's stage from its current state, choose the next skill, and explain input, output and the conditions for moving on"
+  default_prompt: "Use $fde-workflow to judge from the current state of my project which stage it is in, which skill comes next, what has to be prepared and how far to go before moving on."

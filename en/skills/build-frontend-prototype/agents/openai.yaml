@@ -1,0 +1,4 @@
+interface:
+  display_name: "Align Requirements with a Prototype"
+  short_description: "Turn requirements into an overall application experience with page space, list browsing and continuity of work, and align with the customer through a clickable prototype"
+  default_prompt: "Use $build-frontend-prototype to form the overall business and information architecture from requirements and presentation intent, detail page space, list browsing and continuity of work with the included product design method, then complete a clickable prototype with simulated interaction and Emil's details, delivered and reviewed in folders 03/04 without developing a complete system."

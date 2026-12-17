@@ -1,0 +1,6 @@
+interface:
+  display_name: "Product PRD"
+  short_description: "Turn product ideas and confirmed requirements into a traceable product-level PRD with acceptance criteria"
+  default_prompt: "Use $product-prd to write the product requirements into docs/PRD.md."
+policy:
+  allow_implicit_invocation: true

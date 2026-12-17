@@ -1,0 +1,4 @@
+interface:
+  display_name: "Project Acceptance and Evals"
+  short_description: "Turn PRD and Spec acceptance into project cases, real checks and verification evidence"
+  default_prompt: "Use $project-evals to design acceptance cases from the project's PRD and Spec, reuse or add actual checks, and run and record them within the authorized scope."

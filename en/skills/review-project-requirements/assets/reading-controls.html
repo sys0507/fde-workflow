@@ -1,0 +1,32 @@
+  <div class="reading-bar">
+    <div class="reading-controls" role="group" aria-label="Reading settings">
+      <span>Display</span>
+      <label for="reading-size">Text size <select id="reading-size"><option value="standard">Standard</option><option value="larger">Larger</option><option value="large">Large</option></select></label>
+      <label class="density-label" for="reading-density">Spacing <select id="reading-density"><option value="comfortable">Comfortable</option><option value="compact">Compact</option></select></label>
+      <button id="reading-reset" type="button">Reset</button>
+    </div>
+    <div class="reading-legend"><span class="legend-bars" aria-hidden="true"><i></i><i></i></span><span>Focus on problems</span><span class="dot">·</span><span>Align solutions</span><span class="dot">·</span><span>See effects</span></div>
+  </div>
+<script>
+(() => {
+  const size = document.getElementById('reading-size');
+  const density = document.getElementById('reading-density');
+  const state = {size:'standard', density:'comfortable'};
+  function render() {
+    const style = document.documentElement.style;
+    const compact = state.density === 'compact';
+    style.setProperty('--scale', {standard:1, larger:1.15, large:1.3}[state.size]);
+    style.setProperty('--body-line', compact ? '23px' : '26px');
+    style.setProperty('--feature-line', compact ? '18px' : '20px');
+    style.setProperty('--effect-line', compact ? '24px' : '27px');
+    style.setProperty('--card-pad', compact ? '8px' : '11px');
+    style.setProperty('--row-factor', compact ? '.88' : '1');
+    document.body.dataset.readingDensity = state.density;
+    size.value = state.size;
+    density.value = state.density;
+  }
+  size.addEventListener('change', () => {state.size=size.value;render();});
+  density.addEventListener('change', () => {state.density=density.value;render();});
+  document.getElementById('reading-reset').addEventListener('click', () => {state.size='standard';state.density='comfortable';render();});
+})();
+</script>

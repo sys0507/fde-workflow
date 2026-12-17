@@ -1,0 +1,4 @@
+interface:
+  display_name: "Board of Pain Points and Features"
+  short_description: "Fill the approved light three-column board with pain points, features and effects, with reading controls by default"
+  default_prompt: "Use $review-project-requirements to work out pain points, matching features and expected effects from the documents I name, fill the approved light three-column template with reading controls, and create data and index.html in docs/02_requirement-playground/, or update an approved entry in place. Adjust rows and content to the requirement without a new visual design."

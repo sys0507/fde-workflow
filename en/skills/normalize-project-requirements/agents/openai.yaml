@@ -1,0 +1,4 @@
+interface:
+  display_name: "Normalize Project Requirements"
+  short_description: "Organize customer requirements, business agreements and communication records into a traceable requirement context with an index"
+  default_prompt: "Use $normalize-project-requirements to select customer requirements, business agreements and communication records from the folder I name, organize them in docs/01_normalize-project-requirements/ and create or extend the project's AGENTS.md."

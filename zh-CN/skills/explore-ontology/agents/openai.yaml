@@ -1,0 +1,7 @@
+interface:
+  display_name: "浏览业务本体"
+  short_description: "从分析问题浏览概念与证据，查看执行结果、进化效果和版本差异"
+  icon_small: "./assets/evoontology.png"
+  icon_large: "./assets/evoontology.png"
+  brand_color: "#3941EA"
+  default_prompt: "使用 $explore-ontology，通过问题、证据、执行结果和版本对比浏览当前本体。"

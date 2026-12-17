@@ -1,0 +1,4 @@
+interface:
+  display_name: "FDE 工作流总入口"
+  short_description: "根据项目当前情况判断所处阶段，选择下一个 skill，并说明输入、产出与进入下一步的条件"
+  default_prompt: "使用 $fde-workflow，根据我项目的当前情况判断处在哪个阶段、下一步该用哪个 skill、需要准备什么、做到什么程度可以进入下一步。"

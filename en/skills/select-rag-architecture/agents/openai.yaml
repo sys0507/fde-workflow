@@ -1,0 +1,4 @@
+interface:
+  display_name: "Knowledge Retrieval Selection"
+  short_description: "Choose a retrieval architecture from business goals and data, compare results and connect to a minimal runnable build"
+  default_prompt: "Use $select-rag-architecture to recommend a retrieval architecture with a clear basis for the current business need, representative questions and given data, design a minimal verification, and complete building and handover within this authorization."

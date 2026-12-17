@@ -1,0 +1,4 @@
+interface:
+  display_name: "Prepare Business Data"
+  short_description: "Read files and the local environment and choose suitable parsing, cleaning and fact extraction in conversation"
+  default_prompt: "Use $prepare-business-data to check the given data folder and local environment and recommend a processing solution for my preferences on online APIs and local deployment."

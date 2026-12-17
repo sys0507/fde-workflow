@@ -1,0 +1,4 @@
+interface:
+  display_name: "Map an Existing Business System"
+  short_description: "Map an existing business system from its source code and keep separate reference material with an on-demand entry"
+  default_prompt: "Use $understand-existing-system to map the existing business system with me step by step from related source code and material, keep separate reference material and register an on-demand entry in the project AGENTS.md."

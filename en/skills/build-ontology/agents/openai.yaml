@@ -1,0 +1,7 @@
+interface:
+  display_name: "Build Ontology"
+  short_description: "Prepare questions from data and analysis goals, build a semantic layer and show the result"
+  icon_small: "./assets/evoontology.png"
+  icon_large: "./assets/evoontology.png"
+  brand_color: "#3941EA"
+  default_prompt: "Use $build-ontology to build an ontology for this data project, prepare relevant questions from my goals and available project history, and show the result."

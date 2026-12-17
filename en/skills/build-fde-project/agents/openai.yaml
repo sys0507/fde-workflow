@@ -1,0 +1,4 @@
+interface:
+  display_name: "Build and Deliver an FDE Project"
+  short_description: "Set up a standard workspace and product project for FDE delivery and complete the authorized product development"
+  default_prompt: "Use $build-fde-project to prepare the outer Raw folder for customer originals and the workspace entry, create the product project next to it with the standard folders and AGENTS.md / CLAUDE.md, write the PRD, Product Spec and Feature documents, and then implement the authorized scope."

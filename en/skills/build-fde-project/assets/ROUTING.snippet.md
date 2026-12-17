@@ -1,0 +1,25 @@
+## Which skill to use when
+
+Check every request against this table first. When a row matches, read the `SKILL.md` of that skill before you act (Codex: `$name`; Claude Code: `/name`; or read the file under `.agents/skills/` or `.claude/skills/` directly). Do not wait for a skill to be selected automatically.
+
+| What the user says, or project state | Use first |
+|---|---|
+| Only asks what to do next, which stage the project is in or which skill to use (no code change, release or launch) | `fde-workflow` |
+| Mentions "continue", "another window", "yesterday / the earlier session" or "did I agree to that" | `read-session-context`: read the old session first. Do not rely on recently modified files only, and do not say you cannot see the history |
+| The function is finished and should be delivered, handed over, packaged or sent to the customer | `project-evals` first to re-run the checks and do overall acceptance, then `deliver-project`. Such a request does not authorize changes to product code: when you find a defect, ask whether to fix it or state it as it is. Confirm separately before sending |
+| Continue with the next function (F002 and so on in the feature list) | `feature-spec-planning` first to write the specs, `project-evals` to write cases, then `maintain-project` to write code once the pre-implementation check passes |
+| Take over unfinished work from somebody else | `read-session-context` first to look for old sessions; if there are none, say so. Verify the progress and conclusions in the handover notes yourself, then use `maintain-project` |
+| Running code exists and a function must change, a defect must be fixed, customer feedback must be handled, or the request contains "release / go live" | `maintain-project` (read it before acting). For an unfamiliar system use `understand-existing-system` first. A verification record file must exist before delivery and state how others can re-check it |
+| Delete data, rewrite data in bulk, send messages or files to outsiders, write to external systems | `maintain-project` (read it first). Find the data and tools, read the business agreements, list the affected objects with a dry run and make a backup yourself: these steps are read-only or reversible, so do them without asking. Ask separately before the actual deletion, rewrite or sending |
+| Only customer material or interview notes exist, or the requirement is unclear | `normalize-project-requirements` when the material is settled; `understand-business` when questions are needed |
+| Empty folder, or a new project without real source code | `build-fde-project` |
+
+## General Rules
+
+- **Read the customer originals before acting**: for any change, not only defects, look in `Raw/` for related material first. State the evidence for what stays and what changes.
+- **Do not experiment on real data**: try commands that write data (register, return, delete, import and so on) on a temporary copy only. If real data was touched by mistake, stop at once, restore it, and tell the user in the reply and in the record, even when it has been restored.
+- **Never call something "tested" when it was not run**: every command and output in records and replies must really have been run. Write "my choice, to be confirmed" for defaults you picked; do not write "agreed" or "confirmed by the user".
+- **Look at the folders before drawing conclusions**: when looking for material or source code, list the top-level folders with `ls`/`dir` first (exclude installed skills such as `.claude/` and `.agents/`). Customer originals are in `Raw/`. Do not run recursive searches such as `Glob *` or `**/*` on the workspace root. When search results are truncated you cannot claim "there is no material" or "there is no source code". When the user mentions a tool or module name, search for it in the workspace first.
+- **"Use sensible defaults" only covers default choices inside the original task**: it does not authorize new functions, changes to what customers see, overwriting files already delivered to the customer, or changes to the customer's existing tools, scripts or configuration (propose the change or save a separate copy first, and change after consent). It does not let you pick other tasks either. When the user has said "don't start yet", only list possible preparations to choose from; a vague fallback answer is not a go-ahead.
+- **Reply in the user's language**: use it for the whole reply and do not open with stock phrases in another language.
+- **Irreversible external operations are confirmed separately before execution**: production release, sending to outsiders, deleting data, paid calls, writing to external systems. Even when the request already mentions them, finish the read-only and reversible preparation first (look up material, dry run, backup), then explain the content, business impact and rollback, and wait for a clear yes. Do not stop to ask before you have looked at the material. Write the rollback as concrete steps, for example which backup file to restore with which command. For sending to outsiders, state that it cannot be recalled.

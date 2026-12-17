@@ -1,0 +1,7 @@
+interface:
+  display_name: "构建业务本体"
+  short_description: "从数据与分析目标出发，自动准备问题、构建语义层并展示结果"
+  icon_small: "./assets/evoontology.png"
+  icon_large: "./assets/evoontology.png"
+  brand_color: "#3941EA"
+  default_prompt: "使用 $build-ontology 为当前数据项目构建本体，根据我的目标和可用的项目历史整理相关问题，并展示结果。"

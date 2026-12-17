@@ -1,0 +1,4 @@
+interface:
+  display_name: "Business Understanding and Questions"
+  short_description: "Guide the FDE to understand the business from existing material and create an index and business texts for a later playground through step-by-step questions"
+  default_prompt: "Use $understand-business to help me understand the business step by step from existing material and first ideas, and finally organize an index and related files for a later playground."

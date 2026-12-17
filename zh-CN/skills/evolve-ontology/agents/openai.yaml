@@ -1,0 +1,7 @@
+interface:
+  display_name: "改进业务本体"
+  short_description: "结合真实使用记录与探索任务验证改进，展示版本变化和效果"
+  icon_small: "./assets/evoontology.png"
+  icon_large: "./assets/evoontology.png"
+  brand_color: "#3941EA"
+  default_prompt: "使用 $evolve-ontology，用相关的项目任务改进当前本体，补跑缺少的基线，验证改动并展示结果。"

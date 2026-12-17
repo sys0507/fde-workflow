@@ -1,0 +1,4 @@
+interface:
+  display_name: "Prepare Confirmed Requirement Material"
+  short_description: "Create folders for requirements, communication records and business agreements and guide the FDE to put files there"
+  default_prompt: "Use $prepare-requirement-materials to create customer-requirements/, communication-records/ and business-agreements/ in Raw/confirmed-requirements/ of the current working directory and tell me which files belong in each. Only prepare the folders for now."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Interactive Data Classification"
+  short_description: "Identify data forms file by file, read the content, discuss business categories and build the result after review"
+  default_prompt: "Use $classify-project-data to identify the form of the given material and read its content, then discuss the classification with me step by step for the business need, and build it only after I have reviewed and confirmed the concrete plan."

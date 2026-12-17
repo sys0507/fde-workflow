@@ -1,0 +1,4 @@
+interface:
+  display_name: "Project Delivery and Takeover"
+  short_description: "Assemble standard delivery material from current code, specs and acceptance evidence, and check versions and takeover conditions"
+  default_prompt: "Use $deliver-project to assemble delivery material that somebody can take over independently, based on the project's code, valid specs and real acceptance records, and explain scope and remaining limits."
